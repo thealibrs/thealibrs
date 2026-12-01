@@ -1,9 +1,5 @@
 ## Hi I'm Barış 🤞
 
-- </a>I’m currently working as a Software Engineer at [DefineX](https://teamdefinex.com/) 
-- I write some article on [bayten.dev](https://bayten.dev/)
-
-
 ## Some Blog Posts 📑
 - [Design Patterns | Fundamentals](https://bayten.dev/posts/design-patterns-fundamentals/)
 - [Method Overriding and Overloading in Java](https://bayten.dev/posts/method-overriding-and-overloading-in-java/)
